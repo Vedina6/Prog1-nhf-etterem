@@ -1,0 +1,16 @@
+15
+01 leves husleves 800
+02 leves gulyasleves 750
+03 leves tojasleves 700
+04 leves gyumolcsleves 900
+05 leves tarkonyleves 750
+06 foetel lencsefozelek 1200
+07 foetel spagetti 1300
+08 foetel ciganypecsenye 1400
+09 foetel rakottkrumpli 1500
+10 foetel porkolt 1600
+11 desszert palacsinta 600
+12 desszert gesztenyepure 800
+13 desszert tiramisu 700
+14 desszert profiterol 650
+15 desszert csokiszufle 1000
